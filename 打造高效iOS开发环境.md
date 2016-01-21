@@ -8,6 +8,6 @@
 - [XToDo](https://github.com/trawor/XToDo.git)
 - [VVDocumenter-Xcode](https://github.com/onevcat/VVDocumenter-Xcode.git)
 - [Dracula Theme](https://github.com/zenorocha/dracula-theme.git)，德古拉主题
-
+- [Miku](https://github.com/poboke/Miku)，程序猿鼓励师
 ## Dash相关
 - [Dash Plugin for Xcode](https://github.com/omz/Dash-Plugin-for-Xcode.git)
